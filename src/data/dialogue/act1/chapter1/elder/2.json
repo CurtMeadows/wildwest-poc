@@ -1,0 +1,9 @@
+{
+  "id": 2,
+  "text": "Something stirs in the northern ruins. We need your help.",
+  "parentId": 1,
+  "choices": [
+    { "text": "I'll investigate.", "next": 5 },
+    { "text": "Tell me more first.", "next": 4 }
+  ]
+}

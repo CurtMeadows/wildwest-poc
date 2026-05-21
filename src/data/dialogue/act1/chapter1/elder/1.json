@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "text": "Ah, you've finally arrived. The forest has been restless.",
+  "parentId": null,
+  "choices": [
+    { "text": "What do you mean?", "next": 2 },
+    { "text": "I don't have time for this.", "next": 3 }
+  ]
+}

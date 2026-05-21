@@ -1,0 +1,10 @@
+---
+import Layout from "@/layouts/main.astro"
+import { BattleScene } from "@/components/battle/BattleScene"
+---
+
+<Layout>
+  <main class="relative h-full w-full">
+    <BattleScene client:load />
+  </main>
+</Layout>
